@@ -4,6 +4,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenRenderStudio)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/virtual-staging?utm_source=github&utm_medium=readme&utm_campaign=OpenRenderStudio): working internal apps you add to your workspace and adapt to your business.
+
 AI staging & render editing for interior-design and archviz studios. Snap a room photo or drop in a CAD render, run one-click **directed edits** — restyle, material swap, furnish, declutter, relight, upscale, walkthrough video — and package the variants for a client. Built with **React + Tailwind CSS + Hono + D1**. Deploys to Cloudflare Workers via [Clawnify](https://clawnify.com).
 
 An open-source, self-hostable alternative to Collov / InteriorAI — with three differences that matter:
